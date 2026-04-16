@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rancho el Jardín</title>
+  <!-- Importamos la tipografía Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Enlazamos el CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="static-background">
+    <img src="FOTOS/green.jpg" alt="Imagen de fondo estática">
+  </div>
+  
+
+  
+  <!-- Banner de navegación -->
+  <header class="banner">
+    <div class="logo">Rancho el Jardín</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#detalles">Detalles</a></li>
+        <li><a href="#amenidades">Amenidades</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- Sección de Bienvenida -->
+<section id="inicio" class="hero-section bienvenida" style="background-image: url('FOTOS/1.jpg');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Bienvenido a Rancho el Jardín</h1>
+    <p>
+      Descubre el equilibrio perfecto entre naturaleza y confort en nuestro refugio de 32 hectáreas. 
+      Escapa del bullicio urbano y sumérgete en la serenidad de la montaña, en el corazón de Hidalgo, México.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- Sección de Detalles de la Propiedad -->
+<section id="detalles" class="hero-section detalles" style="background-image: url('FOTOS/2.jpg');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h2>Detalles de la Propiedad</h2>
+    <p>
+      Nuestro rancho ofrece amplios espacios con vistas panorámicas y una cabaña de 429 m² diseñada para disfrutar actividades al aire libre, senderismo y ecoturismo. Cada rincón ha sido pensado para brindarte una experiencia única y dinámica.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- Sección de Amenidades -->
+<section id="amenidades" class="hero-section amenidades" style="background-image: url('https://via.placeholder.com/1920x1080/888');">
+  <div class="overlay"></div>
+  
+  <!-- La imagen se aplica como fondo de la sección a través de background-image inline -->
+  <!-- Si se desea usar un contenedor de imagen, se puede dejar vacío o usarlo para la animación -->
+  <div class="image-container">
+    <img src="FOTOS/4.jpg" alt="Fotografía de Amenidades">
+  </div>
+  
+  <!-- Contenedor del contenido (alineado al lado derecho) -->
+  <div class="content">
+    <h2>Amenidades</h2>
+    <ul class="amenities-list">
+      <li>🌄 <strong>Vistas Panorámicas:</strong> Atardeceres inolvidables</li>
+      <li>🏡 <strong>Cabaña de Lujo:</strong> Confort excepcional</li>
+      <li>🌳 <strong>Áreas Verdes:</strong> Amplios espacios naturales</li>
+      <li>🚶 <strong>Senderos Naturales:</strong> Rutas para exploración</li>
+      <li>🔥 <strong>Zona de Fogata:</strong> Noches estrelladas</li>
+      <li>🍃 <strong>Eco Jardín:</strong> Flora autóctona</li>
+      <li>🌊 <strong>Piscina Natural:</strong> Refrescante chapuzón</li>
+      <li>🏞 <strong>Miradores Exclusivos:</strong> Vistas espectaculares</li>
+      <li>🚴 <strong>Rutas para Ciclismo:</strong> Aventura en la montaña</li>
+      <li>🍽 <strong>Área Gourmet:</strong> Experiencia culinaria única</li>
+    </ul>
+  </div>
+</section>
+
+
+  <!-- Sección de Galería -->
+  <section id="galeria" class="container">
+    <h2>Galería</h2>
+    <p>Explora imágenes que capturan la esencia y belleza de Rancho el Jardín.</p>
+    <div class="gallery">
+      <!-- Se agregan 5 imágenes en total -->
+      <div class="img-box" style="background-image: url('FOTOS/amenidad1.jpg');"></div>
+      <div class="img-box" style="background-image: url('FOTOS/amenidad3.jpg');"></div>
+      <div class="img-box" style="background-image: url('FOTOS/amenidad4.jpg');"></div>
+      <div class="img-box" style="background-image: url('FOTOS/amenidad\ 2.jpg');"></div>
+      <div class="img-box" style="background-image: url('FOTOS/ENTRADA.jpg');"></div>
+    </div>
+  </section>
+
+  <!-- Sección de Ubicación con mapa y fotografía centrados -->
+  <section id="ubicacion" class="container">
+    <h2>Ubicación</h2>
+    <p>Encuentra la ubicación privilegiada de Rancho el Jardín en el corazón de Hidalgo.</p>
+    <div class="map-photo-container">
+      <div class="img-box" style="background-image: url('FOTOS/3.jpg');"></div>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.3357442420333!2d-98.97987238423482!3d20.119659486901073!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842f9e5f8ad5e3d3%3A0xa53eab457a2e5f0a!2sHidalgo%2C%20México!5e0!3m2!1ses!2sus!4v1588590587276!5m2!1ses!2sus"
+          allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Contacto -->
+  <section id="contacto" class="container">
+    <h2>Contacto</h2>
+    <p>¿Quieres más información? Completa el formulario y nos pondremos en contacto contigo:</p>
+    <form
+    action="https://formspree.io/f/mrbplgql"
+  method="POST"
+  >
+      <div class="form-group">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+      </div>
+      <div class="form-group">
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+      </div>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Botón Volver Arriba -->
+  <button id="backToTop" title="Volver arriba">↑</button>
+
+  <!-- Footer con animación de rebote -->
+  <footer class="footer">
+    <p>© 2025 Rancho el Jardín - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Ícono de WhatsApp -->
+  <a href="https://wa.me/5663886556" class="whatsapp-icon" target="_blank" title="Chat en WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+      <path fill="#ffffff" d="M20.52 3.48a11.86 11.86 0 0 0-16.74 0 11.86 11.86 0 0 0 0 16.74l-1.35 4.94 4.94-1.35a11.86 11.86 0 0 0 16.74 0 11.86 11.86 0 0 0 0-16.74zm-1.41 12.34a9.24 9.24 0 0 1-13.08 0 9.24 9.24 0 0 1 0-13.08 9.24 9.24 0 0 1 13.08 0 9.24 9.24 0 0 1 0 13.08z"/>
+      <path fill="#ffffff" d="M16.73 14.07c-.27-.14-1.59-.78-1.84-.87-.26-.09-.45-.14-.65.14-.2.27-.78.87-.95 1.05-.17.2-.34.23-.63.09-.29-.14-1.22-.45-2.32-1.43-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.34.43-.51.14-.17.18-.29.27-.48.09-.2.05-.38-.02-.53-.09-.14-.65-1.57-.89-2.16-.24-.57-.48-.49-.65-.5-.17-.01-.38-.01-.58-.01-.2 0-.53.08-.81.38-.28.3-1.06 1.04-1.06 2.54s1.09 2.94 1.24 3.14c.14.2 2.02 3.08 4.9 4.32.68.29 1.21.46 1.63.59.68.21 1.3.18 1.79.11.54-.08 1.59-.65 1.81-1.28.22-.63.22-1.18.15-1.28z"/>
+    </svg>
+  </a>
+
+  <!-- Modal para fullscreen de imágenes en Galería -->
+  <div id="imgModal" class="modal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImg">
+  </div>
+
+  
+  <!-- Enlazamos el JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
